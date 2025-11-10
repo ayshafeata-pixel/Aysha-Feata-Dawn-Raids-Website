@@ -1,0 +1,25 @@
+title {
+    color: black
+}
+
+.container {
+    display: grid;
+    grid-column: 1fr 2fr;
+    grid-row: auto;
+    grid-template-areas: "paragraph-one paragraph-two";
+}
+
+.paragraph-one {
+    grid-area: paragraph-one;
+}
+
+.paragraph-two {
+    grid-area: paragraph-two;
+}
+
+img {
+  outline: 3px solid #8c7000; /* Outline thickness, style, and color */
+  margin: 20px;               /* Space around the image */
+  padding: 5px;               /* Optional: space between image and outline */
+  background-color: #333;     /* Optional: background behind the image */
+}
